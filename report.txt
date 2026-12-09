@@ -1,0 +1,16 @@
+================================
+           LEADERBOARD
+================================
+1. muneeb khalid - 320 points
+2. abdo elassali - 194 points
+3. md durjoy - 153 points
+
+================================
+           STATISTICS
+================================
+Total games played: 3
+Total points: 667
+Highest score: 320
+Lowest score: 153
+Average score: 222.333
+================================
