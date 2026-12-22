@@ -29,6 +29,31 @@ The game also maintains player records, provides a searchable record list, displ
 - Player performance statistics
 - Automatic report generation
 
+##System Requirements
+
+- Windows operating system
+
+- Dev-C++ or another compatible Windows C++ compiler
+
+- Basic C++ compilation environment
+
+The current version uses the Windows-specific <windows.h> library and Sleep() function to create delays during gameplay. Therefore, the source code requires modification before it can compile on Linux or macOS.
+
+##Installation and Execution
+
+##Using Dev-C++
+
+- Download or clone this repository.
+
+- Extract the downloaded ZIP file if necessary.
+
+- Open Dev-C++.
+
+- Open cave_adventure.cpp.
+
+- Select Execute → Compile & Run, or press F11.
+
+- Follow the instructions displayed in the console.
 ## Main Menu
 
 | Option | Description |
