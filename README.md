@@ -41,7 +41,7 @@ The current version uses the Windows-specific <windows.h> library and Sleep() fu
 
 ## Installation and Execution
 
-##Using Dev-C++
+# Using Dev-C++
 
 - Download or clone this repository.
 
