@@ -29,7 +29,7 @@ The game also maintains player records, provides a searchable record list, displ
 - Player performance statistics
 - Automatic report generation
 
-##System Requirements
+## System Requirements
 
 - Windows operating system
 
@@ -39,7 +39,7 @@ The game also maintains player records, provides a searchable record list, displ
 
 The current version uses the Windows-specific <windows.h> library and Sleep() function to create delays during gameplay. Therefore, the source code requires modification before it can compile on Linux or macOS.
 
-##Installation and Execution
+## Installation and Execution
 
 ##Using Dev-C++
 
